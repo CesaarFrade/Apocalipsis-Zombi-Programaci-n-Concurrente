@@ -1,0 +1,2 @@
+2025-04-22 20:21:10 - PRUEBA: el logger funciona correctamente
+2025-04-22 20:23:58 - PRUEBA: el logger funciona correctamente
